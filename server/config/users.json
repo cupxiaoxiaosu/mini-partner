@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "username": "partner_admin_1",
+      "password": "$2b$10$rOzJqZqZqZqZqZqZqZqZqOqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZq",
+      "email": "admin@partner1.com",
+      "full_name": "Partner Admin 1",
+      "partner_id": null,
+      "role": "partner_admin"
+    },
+    {
+      "username": "partner_user_1",
+      "password": "$2b$10$rOzJqZqZqZqZqZqZqZqZqOqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZq",
+      "email": "user@partner1.com",
+      "full_name": "Partner User 1",
+      "partner_id": null,
+      "role": "partner_user"
+    }
+  ]
+}

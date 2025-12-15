@@ -1,0 +1,32 @@
+
+> account-server@1.0.0 dev
+> ts-node-dev --respawn --transpile-only src/index.ts
+
+[INFO] 16:43:05 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+2025-12-13 16:43:05 [[32minfo[39m]: Account Server is running on port 3001 {"service":"account-server"}
+2025-12-13 16:43:05 [[32minfo[39m]: Environment: development {"service":"account-server"}
+2025-12-13 16:43:13 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 16:43:13 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 16:43:44 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 16:43:44 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 16:45:14 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 16:45:14 [[32minfo[39m]: [object Object] {"service":"account-server"}
+[INFO] 16:45:22 Restarting: /Users/surui/Desktop/partner/account-server/src/routes/auth.routes.ts has been modified
+2025-12-13 16:45:22 [[32minfo[39m]: SIGTERM signal received: closing HTTP server {"service":"account-server"}
+2025-12-13 16:45:22 [[32minfo[39m]: Account Server is running on port 3001 {"service":"account-server"}
+2025-12-13 16:45:22 [[32minfo[39m]: Environment: development {"service":"account-server"}
+2025-12-13 16:45:26 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 16:45:26 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 16:45:43 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 16:45:43 [[32minfo[39m]: [object Object] {"service":"account-server"}
+[INFO] 16:45:48 Restarting: /Users/surui/Desktop/partner/account-server/src/services/userService.ts has been modified
+2025-12-13 16:45:48 [[32minfo[39m]: SIGTERM signal received: closing HTTP server {"service":"account-server"}
+2025-12-13 16:45:48 [[32minfo[39m]: Account Server is running on port 3001 {"service":"account-server"}
+2025-12-13 16:45:48 [[32minfo[39m]: Environment: development {"service":"account-server"}
+2025-12-13 16:53:06 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 16:53:06 [[32minfo[39m]: [object Object] {"service":"account-server"}
+2025-12-13 20:19:56 [[32minfo[39m]: [object Object] {"service":"account-server"}
+Error: Invalid credentials
+    at /Users/surui/Desktop/partner/account-server/src/routes/auth.routes.ts:20:13
+[ERROR] 20:19:56 Error: Invalid credentials
+2025-12-13 20:19:56 [[32minfo[39m]: SIGTERM signal received: closing HTTP server {"service":"account-server"}

@@ -1,0 +1,50 @@
+{
+  "keycloak": [
+    {
+      "id": 1,
+      "username": "keycloak_admin",
+      "password": "password123",
+      "email": "keycloak_admin@example.com",
+      "full_name": "Keycloak Admin",
+      "roles": [
+        "keycloak_admin"
+      ]
+    },
+    {
+      "id": 2,
+      "username": "keycloak_user",
+      "password": "password123",
+      "email": "keycloak_user@example.com",
+      "full_name": "Keycloak User",
+      "roles": [
+        "keycloak_user"
+      ]
+    }
+  ],
+  "vidaaaccout": [
+    {
+      "id": 1,
+      "username": "b1",
+      "password": "123456",
+      "email": "b1@sy.com",
+      "full_name": "bb11",
+      "roles": []
+    },
+    {
+      "id": 2,
+      "username": "b2",
+      "password": "123456",
+      "email": "b2@sy.com",
+      "full_name": "bb22",
+      "roles": []
+    },
+    {
+      "id": 3,
+      "username": "user1",
+      "password": "123456",
+      "email": "user1@siry.com",
+      "full_name": "user1",
+      "roles": []
+    }
+  ]
+}
